@@ -17,6 +17,8 @@ import {
   Bell,
   Copy,
   Check,
+  FileDown,
+  CalendarDays,
 } from "@lucide/astro";
 
 const lang = "en" as const;
@@ -25,6 +27,7 @@ const faqItems = getFAQs(lang);
 const featuresHref = getLocalizedPath("features", lang);
 const repoUrl = "https://github.com/passion4it-gmbh/passionfruit";
 const releasesUrl = `${repoUrl}/releases`;
+const flyerHref = "/downloads/passionfruit-flyer.pdf";
 const installCommand = t("home.ctaSection.command");
 ---
 
@@ -127,6 +130,10 @@ const installCommand = t("home.ctaSection.command");
               class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1"
             />
           </Button>
+          <Button href={flyerHref} variant="secondary" tone="on-dark" download>
+            <FileDown class="w-4 h-4 mr-2" />
+            {t("home.offer.download")}
+          </Button>
           <Button href={repoUrl} variant="secondary" tone="on-dark">
             <ExternalLink class="w-4 h-4 mr-2" />
             GitHub
@@ -203,6 +210,45 @@ const installCommand = t("home.ctaSection.command");
           </div>
         </FadeUp>
       </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ONBOARDING PACKAGE ═══════════ -->
+  <section
+    class="relative py-20 md:py-28 bg-surface-dark noise overflow-hidden"
+  >
+    <div class="container relative z-10">
+      <FadeUp>
+        <div class="max-w-2xl mx-auto text-center">
+          <p class="eyebrow text-accent-glow">{t("home.offer.eyebrow")}</p>
+          <h2 class="text-h2 text-text-on-dark mt-4">
+            {t("home.offer.title")}
+          </h2>
+          <p class="text-body-lg text-text-on-dark/60 mt-4">
+            {t("home.offer.subtitle")}
+          </p>
+          <div class="mt-8 flex flex-wrap gap-4 justify-center">
+            <Button
+              href={flyerHref}
+              variant="primary"
+              tone="on-dark"
+              class="btn-glow"
+              download
+            >
+              <FileDown class="w-4 h-4 mr-2" />
+              {t("home.offer.download")}
+            </Button>
+            <Button
+              href={t("home.offer.bookingHref")}
+              variant="secondary"
+              tone="on-dark"
+            >
+              <CalendarDays class="w-4 h-4 mr-2" />
+              {t("home.offer.booking")}
+            </Button>
+          </div>
+        </div>
+      </FadeUp>
     </div>
   </section>
 

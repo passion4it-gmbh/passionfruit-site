@@ -147,6 +147,14 @@
         "title": "Live gehen mit /deploy",
         "description": "Claude richtet Cloudflare Pages ein, verknüpft die Domain, schaltet Vorschau-Deployments für PRs ein. Jeder Push auf main veröffentlicht."
       }
+    },
+    "offer": {
+      "eyebrow": "Mit PASSION4IT starten",
+      "title": "Lieber mit Begleitung? Das Einstiegspaket",
+      "subtitle": "PASSION4IT, das Team hinter passionfruit, richtet mit dir die Werkzeuge ein, baut mit dir die erste Seite und schult dein Team im Umgang mit KI. Einmalig 1.500 € netto, danach laufen ab ca. 21 € im Monat.",
+      "download": "Flyer herunterladen (PDF)",
+      "booking": "Erstgespräch buchen",
+      "bookingHref": "https://passion4it.de/booking/?utm_source=passionfruit.passion4it.de&utm_medium=referral&utm_campaign=passionfruit-startseite"
     }
   },
   "legal": {
