@@ -48,9 +48,15 @@
       "sending": "Wird gesendet...",
       "success": "Vielen Dank! Deine Nachricht wurde gesendet.",
       "error": "Leider ist ein Fehler aufgetreten. Bitte versuche es erneut.",
-      "privacyNoticePrefix": "Mit dem Absenden stimmen Sie unserer ",
+      "privacyNoticePrefix": "Mit dem Absenden stimmst du unserer ",
       "privacyLinkLabel": "Datenschutzerklärung",
       "privacyNoticeSuffix": " zu."
+    },
+    "booking": {
+      "title": "Lieber direkt sprechen?",
+      "text": "Buche ein unverbindliches Erstgespräch. Wir zeigen dir, wie deine Website mit passionfruit entsteht.",
+      "cta": "Erstgespräch buchen",
+      "href": "https://passion4it.de/booking/?utm_source=passionfruit.passion4it.de&utm_medium=referral&utm_campaign=passionfruit-kontakt"
     }
   },
   "error": {

@@ -7,7 +7,7 @@ import AsymmetricHero from "~/components/sections/AsymmetricHero.astro";
 import Button from "~/components/Button.astro";
 import Prose from "~/components/Prose.astro";
 import { getAlternateCollectionSlug, findPageByKey } from "~/lib/page-registry";
-import { Mail, Phone, MapPin, Send } from "@lucide/astro";
+import { Mail, Phone, MapPin, Send, CalendarDays } from "@lucide/astro";
 
 interface Props {
   lang: Locale;
@@ -99,6 +99,20 @@ const inputClasses =
               <MapPin class="w-5 h-5 text-accent flex-shrink-0" />
               <span>{t("contact.info.address")}</span>
             </div>
+          </div>
+          <div class="card mt-10 p-6">
+            <p class="text-h3 text-text-heading">
+              {t("contact.booking.title")}
+            </p>
+            <p class="text-muted mt-2">{t("contact.booking.text")}</p>
+            <Button
+              href={t("contact.booking.href")}
+              variant="primary"
+              class="btn-glow mt-5"
+            >
+              <CalendarDays class="w-4 h-4 mr-2" />
+              {t("contact.booking.cta")}
+            </Button>
           </div>
         </div>
 

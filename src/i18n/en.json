@@ -51,6 +51,12 @@
       "privacyNoticePrefix": "By submitting, you agree to our ",
       "privacyLinkLabel": "Privacy Policy",
       "privacyNoticeSuffix": "."
+    },
+    "booking": {
+      "title": "Rather talk directly?",
+      "text": "Book a no-obligation intro call. We'll show you how your website comes together with passionfruit.",
+      "cta": "Book an intro call",
+      "href": "https://passion4it.de/en/booking/?utm_source=passionfruit.passion4it.de&utm_medium=referral&utm_campaign=passionfruit-kontakt"
     }
   },
   "error": {

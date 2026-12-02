@@ -1,9 +1,9 @@
 ---
 translationKey: "contact"
 title: "Kontakt"
-description: "Nehmen Sie Kontakt mit uns auf — wir freuen uns auf Ihr Projekt."
+description: "Nimm Kontakt mit uns auf, wir freuen uns auf dein Projekt."
 ---
 
-## Schreiben Sie uns
+## Schreib uns
 
-Haben Sie ein Projekt im Sinn? Wir freuen uns darauf, von Ihnen zu hören. Nutzen Sie das Kontaktformular oder schreiben Sie uns direkt eine E-Mail.
+Hast du ein Projekt im Sinn? Wir freuen uns darauf, von dir zu hören. Nutze das Kontaktformular oder schreib uns direkt eine E-Mail.
