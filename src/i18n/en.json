@@ -51,6 +51,12 @@
       "privacyNoticePrefix": "By submitting, you agree to our ",
       "privacyLinkLabel": "Privacy Policy",
       "privacyNoticeSuffix": "."
+    },
+    "booking": {
+      "title": "Rather talk directly?",
+      "text": "Book a no-obligation intro call. We'll show you how your website comes together with passionfruit.",
+      "cta": "Book an intro call",
+      "href": "https://passion4it.de/en/booking/?utm_source=passionfruit.passion4it.de&utm_medium=referral&utm_campaign=passionfruit-kontakt"
     }
   },
   "error": {
@@ -147,6 +153,14 @@
         "title": "Go live with /deploy",
         "description": "Claude sets up Cloudflare Pages, points your domain, and wires preview deploys for every PR. Every push to main publishes."
       }
+    },
+    "offer": {
+      "eyebrow": "Start with PASSION4IT",
+      "title": "Prefer a guided start? The onboarding package",
+      "subtitle": "PASSION4IT, the team behind passionfruit, sets up your tools with you, builds your first page together with you and trains your team on working with AI. A one-off €1,500 (net), then from about €21 a month to run.",
+      "download": "Download the flyer (PDF, in German)",
+      "booking": "Book an intro call",
+      "bookingHref": "https://passion4it.de/en/booking/?utm_source=passionfruit.passion4it.de&utm_medium=referral&utm_campaign=passionfruit-startseite"
     }
   },
   "legal": {
